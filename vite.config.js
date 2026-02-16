@@ -4,5 +4,5 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/resto/', // Base path for landercreative.org/resto/
+  base: '/', // Base path for landercreative.org/resto/
 })
